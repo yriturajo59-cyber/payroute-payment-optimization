@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train_Time_Sec
+Logistic Regression,92.3,92.3,100.0,95.99,0.6796,1.73
+Random Forest,92.3,92.3,100.0,95.99,0.6979,58.71
+Gradient Boosting,92.3,92.3,100.0,95.99,0.7044,15.47

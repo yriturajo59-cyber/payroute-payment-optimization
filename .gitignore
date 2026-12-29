@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+data/payment_transactions.csv
+data/payment_transactions_processed.csv
+data/*.npy
+sql/*.db
+models/*.pkl
+.vercel/

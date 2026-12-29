@@ -1,0 +1,77 @@
+[
+  {
+    "rank": 1,
+    "feature": "amount",
+    "importance_pct": 11.3
+  },
+  {
+    "rank": 2,
+    "feature": "amount_log",
+    "importance_pct": 11.26
+  },
+  {
+    "rank": 3,
+    "feature": "account_age_log",
+    "importance_pct": 10.16
+  },
+  {
+    "rank": 4,
+    "feature": "account_age_days",
+    "importance_pct": 10.05
+  },
+  {
+    "rank": 5,
+    "feature": "day",
+    "importance_pct": 7.7
+  },
+  {
+    "rank": 6,
+    "feature": "hour",
+    "importance_pct": 6.48
+  },
+  {
+    "rank": 7,
+    "feature": "month",
+    "importance_pct": 5.56
+  },
+  {
+    "rank": 8,
+    "feature": "city_baseline",
+    "importance_pct": 5.1
+  },
+  {
+    "rank": 9,
+    "feature": "day_of_week_encoded",
+    "importance_pct": 4.22
+  },
+  {
+    "rank": 10,
+    "feature": "merchant_baseline",
+    "importance_pct": 3.23
+  },
+  {
+    "rank": 11,
+    "feature": "city_tier",
+    "importance_pct": 3.22
+  },
+  {
+    "rank": 12,
+    "feature": "merchant_encoded",
+    "importance_pct": 3.16
+  },
+  {
+    "rank": 13,
+    "feature": "payment_method_encoded",
+    "importance_pct": 3.13
+  },
+  {
+    "rank": 14,
+    "feature": "payment_method_baseline",
+    "importance_pct": 3.0
+  },
+  {
+    "rank": 15,
+    "feature": "city_encoded",
+    "importance_pct": 2.8
+  }
+]
